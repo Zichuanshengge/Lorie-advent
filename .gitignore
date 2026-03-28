@@ -1,0 +1,81 @@
+# ==================== Python ====================
+# 字节缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 虚拟环境
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# qwen code
+.qwen
+
+# ==================== 深度学习 ====================
+# PyTorch
+*.pth
+*.pt
+*.onnx
+
+# TensorFlow
+*.ckpt
+*.h5
+checkpoint
+
+# 模型文件（太大，不建议提交）
+model_fine_tuning/txt_model/model/
+model_fine_tuning/tts_model/model/
+model_fine_tuning/tts_model/output/
+model_fine_tuning/txt_model/outputs/
+
+# ==================== 项目特定 ====================
+# 临时文件
+tmp/
+*.tmp
+*.log
+model_fine_tuning/logs/
+
+# 生成的音频文件和jsonl
+*.wav
+*.mp3
+model_fine_tuning/tts_model/audio_process/jsonl/
+
+# RAG 向量库（可以重新生成）
+RAG/data/chroma_db/
+
+# 嵌入向量缓存
+RAG/data/embedded_chunks.json
+
+# 环境配置（包含 API Key，不要提交）
+.env
+.env.local
+.env.*.local
+
+# ==================== 系统文件 ====================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==================== Jupyter Notebook ====================
+.ipynb_checkpoints
+
+# ==================== 测试 ====================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ==================== 文档 ====================
+# 如果不需要提交训练数据
+RAG/data/
+model_fine_tuning/txt_model/data/mumu
