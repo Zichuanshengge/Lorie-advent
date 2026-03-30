@@ -14,7 +14,7 @@ tokenizer = AutoTokenizer.from_pretrained(BASE_MODEL, trust_remote_code=True)
 base_model = AutoModelForCausalLM.from_pretrained(
     BASE_MODEL,
     device_map="auto",
-    torch_dtype=torch.float16,
+    dtype=torch.float16,
     trust_remote_code=True,
 )
 model = PeftModel.from_pretrained(base_model, MODEL_PATH)

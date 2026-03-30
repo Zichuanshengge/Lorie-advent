@@ -78,4 +78,4 @@ htmlcov/
 # ==================== 文档 ====================
 # 如果不需要提交训练数据
 RAG/data/
-model_fine_tuning/txt_model/data/mumu
+model_fine_tuning/txt_model/data/
