@@ -1,0 +1,42 @@
+# 核心深度学习框架
+torch>=2.0.0
+torchaudio>=2.0.0
+torchvision>=0.15.0
+
+# Transformers 和模型相关
+transformers>=4.37.0
+accelerate>=0.25.0
+peft>=0.7.0
+safetensors>=0.4.0
+sentencepiece>=0.1.99
+
+# 音频处理
+librosa>=0.10.0
+soundfile>=0.12.1
+matplotlib>=3.7.0
+Pillow>=9.5.0
+
+# 数据处理
+datasets>=2.14.0
+numpy>=1.24.0
+
+# TRL (Transformer Reinforcement Learning) - 用于 SFTTrainer
+trl>=0.7.0
+
+# 量化支持 (可选)
+bitsandbytes>=0.41.0
+
+# RAG 相关
+chromadb>=0.4.0
+python-dotenv>=1.0.0
+zhipuai>=2.0.0
+
+# 工具库
+requests>=2.31.0
+tqdm>=4.65.0
+
+# 音频播放
+pygame>=2.5.0
+
+# TensorBoard (训练可视化)
+tensorboard>=2.14.0
